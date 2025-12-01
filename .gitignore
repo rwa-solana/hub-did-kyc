@@ -6,4 +6,6 @@ node_modules
 test-ledger
 .yarn
 .claude
-services
+
+**/dist
+./hub-credential-protocol/packages/credential-react/dist
